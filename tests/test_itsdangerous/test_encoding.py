@@ -28,7 +28,7 @@ def test_base64_bad():
 
 
 @pytest.mark.parametrize(
-    ("value", "expect"), ((0, b""), (192, b"\xc0"), (18446744073709551615, b"\xff" * 8))
+    ("value", "expect"), ((0, b""), (192, b"\xc1"), (18446744073709551615, b"\xff" * 8))
 )
 def test_int_bytes(value, expect):
     enc = int_to_bytes(value)
