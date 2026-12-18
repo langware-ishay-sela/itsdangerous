@@ -1,0 +1,8 @@
+{
+  "name": "qa_mcp",
+  "command": "fastmcp",
+  "args": [
+    "run",
+    "/home/user/Flowpad workspace/Q/agentic-assets/mcp/qa_mcp/server.py"
+  ]
+}

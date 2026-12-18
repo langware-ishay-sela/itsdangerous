@@ -1,0 +1,31 @@
+{
+  "type": "agent",
+  "id": "b083a979-32de-440e-837d-536695ef0970",
+  "name": "qa_developer",
+  "title": "QA Developer",
+  "description": "This repository's own QA developer: finds the root cause of a failed test run and fixes failing tests, on tasks from Q's task queue. The repository owns it and tunes it.",
+  "machine_size": "sm",
+  "skills": [
+    "skill-0dfe34ba-586f-45b6-92fa-d264a4b298d9",
+    "skill-59a1452d-cb85-41d8-a765-cccbbfd2acbe",
+    "skill-4d922345-7056-4878-8522-3a88b0fd1d6c",
+    "skill-68733c80-5fc4-4734-b112-2381bf083304",
+    "skill-ff477b5c-ee99-4357-90fe-7097591eafe4"
+  ],
+  "mcp_servers": [
+    "mcp-dd57d75e-389d-41cd-a95b-7dddcf65e36c"
+  ],
+  "subagents": [],
+  "additional_dirs": [],
+  "load_flowpad_assistant": true,
+  "assistant_skills": [
+    "rca"
+  ],
+  "chief_of_staff": false,
+  "cli_options": {},
+  "enabled": true,
+  "intro": "",
+  "auto_launch": false,
+  "auto_launch_prompt": "",
+  "model": "lg"
+}
